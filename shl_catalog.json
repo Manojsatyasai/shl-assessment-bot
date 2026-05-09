@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/solutions/products/java-8-new/",
+    "test_type": "K",
+    "description": "Measures Java programming skills"
+  },
+  {
+    "name": "Python Programming Test",
+    "url": "https://www.shl.com/solutions/products/python/",
+    "test_type": "K",
+    "description": "Measures Python coding ability"
+  },
+  {
+    "name": "SQL Test",
+    "url": "https://www.shl.com/solutions/products/sql/",
+    "test_type": "K",
+    "description": "Measures SQL database skills"
+  },
+  {
+    "name": "General Ability Test",
+    "url": "https://www.shl.com/solutions/products/general-ability/",
+    "test_type": "A",
+    "description": "Measures cognitive ability"
+  },
+  {
+    "name": "Numerical Reasoning",
+    "url": "https://www.shl.com/solutions/products/numerical-reasoning/",
+    "test_type": "A",
+    "description": "Measures numerical problem solving"
+  },
+  {
+    "name": "Verbal Reasoning",
+    "url": "https://www.shl.com/solutions/products/verbal-reasoning/",
+    "test_type": "A",
+    "description": "Measures verbal comprehension"
+  },
+  {
+    "name": "Inductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/inductive-reasoning/",
+    "test_type": "A",
+    "description": "Measures logical thinking"
+  },
+  {
+    "name": "Deductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/deductive-reasoning/",
+    "test_type": "A",
+    "description": "Measures decision-making ability"
+  },
+  {
+    "name": "OPQ32r Personality Test",
+    "url": "https://www.shl.com/solutions/products/opq32/",
+    "test_type": "P",
+    "description": "Measures workplace personality traits"
+  },
+  {
+    "name": "Situational Judgement Test",
+    "url": "https://www.shl.com/solutions/products/situational-judgement/",
+    "test_type": "B",
+    "description": "Measures behavioral decision-making"
+  }
+]
